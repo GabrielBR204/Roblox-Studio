@@ -21,6 +21,14 @@
 2. Root scale 1.0
 3. Materials: StandardMaterial3D from PBR textures
 
+## Roblox Studio
+
+1. FBX (Apply Scalings: FBX Unit Scale, Z Forward, Y Up) or glTF
+2. Importer Scale Unit: Stud (Blender Unit System None) or Meter (25:7 studs/m)
+3. One material per mesh → SurfaceAppearance
+4. Collision: CollisionFidelity per MeshPart (no UCX)
+5. Details: `roblox-export`
+
 ## First Import Test Checklist
 
 - [ ] Known dimension matches (door = 2m)

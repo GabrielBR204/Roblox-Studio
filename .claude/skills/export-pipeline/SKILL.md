@@ -95,6 +95,11 @@ Compression: Draco (if supported by engine)
 - GLTF/GLB preferred
 - +Y up default
 
+### Roblox
+- Studs (1 stud = 0.28 m); FBX Unit Scale or glTF
+- 20k triangles and one material per MeshPart
+- See `roblox-export`
+
 ## Collision Export
 
 ```

@@ -19,7 +19,7 @@ Intentional LOD chains. Preserve silhouette. Validate reductions.
 
 - Game assets needing LOD0–N
 - Batch LOD for modular kits
-- Before Unity/Unreal/Godot export
+- Before Unity/Unreal/Godot export (not Roblox: it generates LODs itself, export LOD0 only)
 
 ## Workflow
 

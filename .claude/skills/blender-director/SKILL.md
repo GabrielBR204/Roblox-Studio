@@ -99,6 +99,7 @@ Before any work, determine:
 | Unity-specific export | unity-export | export-pipeline, lod-pipeline, collision-proxy |
 | Unreal-specific export | unreal-export | export-pipeline, lod-pipeline, collision-proxy |
 | Godot-specific export | godot-export | export-pipeline, lod-pipeline, collision-proxy |
+| Roblox Studio export | roblox-export | export-pipeline, asset-optimization, texture-workflow |
 | QA gate, screenshot review, ship check | qa-review | asset-optimization, lookdev, blender-director |
 | Psychological horror aesthetic | horror-style | lighting, environment-artist, set-dressing |
 | Cosmic / Lovecraftian / eldritch | cosmic-eldritch-horror | horror-style, creature-artist, vfx-fx |
@@ -259,7 +260,7 @@ blender-director → [discipline] → lookdev → camera-cinematography → ligh
 
 ### Engine Delivery
 ```
-blender-director → asset-optimization → lod-pipeline → collision-proxy → unity-export|unreal-export|godot-export → qa-review
+blender-director → asset-optimization → lod-pipeline → collision-proxy → unity-export|unreal-export|godot-export|roblox-export → qa-review
 ```
 
 ## MCP Integration
@@ -346,6 +347,7 @@ Engine delivery?
 ├── Unity → unity-export
 ├── Unreal → unreal-export
 ├── Godot → godot-export
+├── Roblox → roblox-export
 └── Generic → export-pipeline
 
 Does it need animation?
@@ -355,4 +357,4 @@ Does it need animation?
 
 ## Knowledge Reference
 
-AAA, Blender, MCP, game-ready, technical art, pipeline, production brief, hard surface, prop artist, vehicle artist, environment art, character art, creature art, vegetation, set dressing, hair groom, cloth sim, VFX, physics, camera cinematography, compositing, lookdev, archviz, sculpting, retopology, UV unwrapping, PBR materials, texture baking, geometry nodes, procedural modeling, lighting, Cycles, Eevee, AgX, animation, rigging, LOD, collision proxy, scene assembly, QA review, export, FBX, GLTF, USD, Unity, Unreal, Godot, horror, PSX horror, lowpoly, anime, voxel, isometric, stylized, realistic, reference image match, photo match, silhouette, panel breaks, greebles, blender-mcp, COL_, SM_, MAT_, LGT_, CAM_, ARM_, AN_, UCX_
+AAA, Blender, MCP, game-ready, technical art, pipeline, production brief, hard surface, prop artist, vehicle artist, environment art, character art, creature art, vegetation, set dressing, hair groom, cloth sim, VFX, physics, camera cinematography, compositing, lookdev, archviz, sculpting, retopology, UV unwrapping, PBR materials, texture baking, geometry nodes, procedural modeling, lighting, Cycles, Eevee, AgX, animation, rigging, LOD, collision proxy, scene assembly, QA review, export, FBX, GLTF, USD, Unity, Unreal, Godot, Roblox, horror, PSX horror, lowpoly, anime, voxel, isometric, stylized, realistic, reference image match, photo match, silhouette, panel breaks, greebles, blender-mcp, COL_, SM_, MAT_, LGT_, CAM_, ARM_, AN_, UCX_

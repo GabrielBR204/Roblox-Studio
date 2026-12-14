@@ -9,6 +9,7 @@ Extended routing tables for the Blender Director.
 | Unity | unity-export | GLB/GLTF modern; FBX for humanoid/legacy |
 | Unreal | unreal-export | FBX; UCX collision; verify cm scale |
 | Godot | godot-export | GLTF/GLB preferred |
+| Roblox | roblox-export | FBX/glTF; studs; 20k tris; one material per MeshPart |
 | Generic / multi | export-pipeline | Confirm axis and scale; then engine skill if known |
 
 ## By Production Phase
@@ -26,7 +27,7 @@ Extended routing tables for the Blender Director.
 | Reference compare | rendering + lighting | visual-match-checklist |
 | Scene layout | scene-assembly + set-dressing | qa-review |
 | Performance | asset-optimization + lod-pipeline | collision-proxy |
-| Delivery | unity-export / unreal-export / godot-export / export-pipeline | qa-review + validation-checklist |
+| Delivery | unity-export / unreal-export / godot-export / roblox-export / export-pipeline | qa-review + validation-checklist |
 
 ## Style + Discipline Matrix (core)
 
